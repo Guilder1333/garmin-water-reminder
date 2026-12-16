@@ -1,0 +1,11 @@
+<properties>
+    <property id="goal" type="number">2000</property>
+    <property id="amount1" type="number">100</property>
+    <property id="amount2" type="number">200</property>
+    <property id="amount3" type="number">300</property>
+    <property id="amount4" type="number">500</property>
+    <property id="defaultAmount" type="number">250</property>
+    <property id="intervalMin" type="number">60</property>
+    <property id="startHour" type="number">8</property>
+    <property id="endHour" type="number">22</property>
+</properties>

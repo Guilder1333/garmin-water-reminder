@@ -1,0 +1,16 @@
+<strings>
+    <string id="AppName">Water Reminder</string>
+    <string id="Settings">Settings</string>
+    <string id="Goal">Daily goal (ml)</string>
+    <string id="Amount1">Button 1 (ml)</string>
+    <string id="Amount2">Button 2 (ml)</string>
+    <string id="Amount3">Button 3 (ml)</string>
+    <string id="Amount4">Button 4 (ml)</string>
+    <string id="DefaultAmount">Default amount (ml)</string>
+    <string id="Interval">Reminder interval (min)</string>
+    <string id="StartHour">Reminders from (hour)</string>
+    <string id="EndHour">Reminders until (hour)</string>
+    <string id="ReminderTitle">Drink water</string>
+    <string id="ActionOpen">Open</string>
+    <string id="ActionSkip">Skip</string>
+</strings>

@@ -1,0 +1,29 @@
+<settings>
+    <setting propertyKey="@Properties.goal" title="@Strings.Goal">
+        <settingConfig type="numeric" min="500" max="6000"/>
+    </setting>
+    <setting propertyKey="@Properties.amount1" title="@Strings.Amount1">
+        <settingConfig type="numeric" min="50" max="1000"/>
+    </setting>
+    <setting propertyKey="@Properties.amount2" title="@Strings.Amount2">
+        <settingConfig type="numeric" min="50" max="1000"/>
+    </setting>
+    <setting propertyKey="@Properties.amount3" title="@Strings.Amount3">
+        <settingConfig type="numeric" min="50" max="1000"/>
+    </setting>
+    <setting propertyKey="@Properties.amount4" title="@Strings.Amount4">
+        <settingConfig type="numeric" min="50" max="1000"/>
+    </setting>
+    <setting propertyKey="@Properties.defaultAmount" title="@Strings.DefaultAmount">
+        <settingConfig type="numeric" min="50" max="1000"/>
+    </setting>
+    <setting propertyKey="@Properties.intervalMin" title="@Strings.Interval">
+        <settingConfig type="numeric" min="5" max="240"/>
+    </setting>
+    <setting propertyKey="@Properties.startHour" title="@Strings.StartHour">
+        <settingConfig type="numeric" min="0" max="23"/>
+    </setting>
+    <setting propertyKey="@Properties.endHour" title="@Strings.EndHour">
+        <settingConfig type="numeric" min="1" max="24"/>
+    </setting>
+</settings>
